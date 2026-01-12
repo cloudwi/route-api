@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.1.1"
+gem "rails", "~> 8.1.2"
 # Use MySQL as the database for Active Record (Trilogy is the recommended MySQL adapter for Rails 8)
 gem "trilogy", "~> 2.9"
 # Use SQLite for test environment (faster, in-memory)
