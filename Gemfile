@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.1"
 # Use MySQL as the database for Active Record (Trilogy is the recommended MySQL adapter for Rails 8)
-gem "trilogy", "~> 2.9"
+gem "trilogy", "~> 2.11"
 # Use SQLite for test environment (faster, in-memory)
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
